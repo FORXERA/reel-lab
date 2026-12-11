@@ -1,0 +1,65 @@
+{
+  "batch": "20261211-0303-fxf19",
+  "variants": [
+    {
+      "id": "v01",
+      "hook": "This site has a spinning kebab",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v01.mp4"
+    },
+    {
+      "id": "v02",
+      "hook": "You scroll. The spit turns.",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v02.mp4"
+    },
+    {
+      "id": "v03",
+      "hook": "A kebab shop site done right",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v03.mp4"
+    },
+    {
+      "id": "v04",
+      "hook": "Your scroll powers the doner",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v04.mp4"
+    },
+    {
+      "id": "v05",
+      "hook": "Most kebab sites are boring",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v05.mp4"
+    },
+    {
+      "id": "v06",
+      "hook": "Scrolling just got tasty",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v06.mp4"
+    },
+    {
+      "id": "v07",
+      "hook": "Would you scroll this kebab site",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v07.mp4"
+    },
+    {
+      "id": "v08",
+      "hook": "The spit turns when you scroll",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v08.mp4"
+    },
+    {
+      "id": "v09",
+      "hook": "Web design with a doner twist",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v09.mp4"
+    },
+    {
+      "id": "v10",
+      "hook": "Boring site or turning spit",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v10.mp4"
+    },
+    {
+      "id": "v11",
+      "hook": "I built a kebab shop that scroll",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v11.mp4"
+    },
+    {
+      "id": "v12",
+      "hook": "Scroll slower and watch this",
+      "url": "https://forxera.github.io/reel-lab/out/20261211-0303-fxf19/v12.mp4"
+    }
+  ]
+}
