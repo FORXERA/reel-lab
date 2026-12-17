@@ -2,6 +2,7 @@
 # Baut aus einem Quell-Reel mehrere Varianten (Hook-Text, Zoom, Farbton, Schnittbeginn)
 # und legt sie auf der gh-pages-Branche ab (oeffentliche Video-URLs fuer die Instagram-API).
 set -euo pipefail
+if [[ "${BATCH_ID:-}" == *-hgstr-* ]]; then exec bash "$(dirname "$0")/render_mix.sh"; fi
 
 : "${SOURCE_URL:?}" "${BATCH_ID:?}" "${HOOKS:?}" "${GITHUB_TOKEN:?}"
 WORK=$(mktemp -d)
